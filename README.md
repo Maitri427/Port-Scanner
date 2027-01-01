@@ -6,7 +6,7 @@ A beginner-friendly TCP port scanner developed using Python.
 
 This project is an educational cybersecurity tool inspired by the basic functionality of Nmap.
 
-It allows users to enter an IPv4 address and select ports they want to scan.
+It allows users to enter an IPv4 address and select ports they want to scan using TCP connections.
 
 ## Features
 
@@ -23,20 +23,20 @@ It allows users to enter an IPv4 address and select ports they want to scan.
 ## Technologies Used
 
 - Python 3
-- Socket
-- IP Address
+- Socket Programming
+- IP Address Validation (`ipaddress`)
 - ThreadPoolExecutor
-- Concurrent Futures
+- Concurrent Futures (`concurrent.futures`)
 
 ## How to Run
 
 1. Install Python 3.
-2. Download or clone this repository.
-3. Open the project folder.
+2. Clone or download this repository.
+3. Open the project folder in your terminal.
 4. Run:
 
 ```bash
-python3 main.py
+python3 port_scanner.py
 ```
 
 ## Learning Objectives
